@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.4](https://github.com/scabraha/tautulli-exporter/compare/v2.1.3...v2.1.4) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** update dependency prometheus-client to v0.27.0 ([#40](https://github.com/scabraha/tautulli-exporter/issues/40)) ([2800fe0](https://github.com/scabraha/tautulli-exporter/commit/2800fe0386840834843d3fece304f1796643d979))
+
 ## [2.1.3](https://github.com/scabraha/tautulli-exporter/compare/v2.1.2...v2.1.3) (2026-07-31)
 
 
